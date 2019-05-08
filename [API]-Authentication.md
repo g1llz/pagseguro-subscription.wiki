@@ -38,13 +38,13 @@ Content-Type: application/json;charset=ISO-8859-1
 ```js
 {
     "status": 401,
-    "message": "email or password is incorrect"
+    "error": "email or password is incorrect"
 }
 ```
 + **500** (application/json)
 ```js
 {
     "status": 500,
-    "message": "MySQL Error"
+    "error": "MySQL Error"
 }
 ```
