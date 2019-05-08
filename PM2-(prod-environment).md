@@ -3,7 +3,7 @@
 Before start:
 + copy the file `example.ecosystem.config.js` and rename to `ecosystem.config.js`.
 + change the file with your production credentials 😄 
-+ finally `pm2 start ecosystem.config.js` to run!
++ finally `pm2 start ecosystem.config.js` to run!  
 
 ```js
 apps: [{
