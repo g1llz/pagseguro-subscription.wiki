@@ -8,16 +8,16 @@ Antes de iniciar faça:
 
 **1 - Credenciais**
 
-Coloque suas credenciais do Pagseguro sandbox. As mesmas podem ser obtidas acessando [PAGSEGURO SandBox](https://sandbox.pagseguro.uol.com.br)
+Coloque suas credenciais do PagSeguro sandbox. As mesmas podem ser obtidas acessando [PagSeguro SandBox](https://sandbox.pagseguro.uol.com.br)
 ```js
 PAG_URL=https://ws.sandbox.pagseguro.uol.com.br
 PAG_EMAIL=
 PAG_TOKEN=
 ```
 
-**2 - URL que receberá as notificações enviados pelo PAGSEGURO**
+**2 - URL que receberá as notificações enviados pelo PagSeguro**
 
-Informe a URL que receberá todas as notificações enviadas pelo PAGSEGURO. Eles enviam todos os status de mudanças ocorridas na assinatura através dessas notificações.
+Informe a URL que receberá todas as notificações enviadas pelo PagSeguro. Eles enviam todos os status de mudanças ocorridas na assinatura através dessas notificações.
   
 **_O PAGSEGURO envia a requisição através do método POST._
 ```js
