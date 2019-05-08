@@ -7,16 +7,16 @@ Below has a resume of all variable of your file. Before start:
 
 **1 - Credentials**
 
-Put your credentials of Pagseguro sandbox. This credentials you should get at [PAGSEGURO SandBox](https://sandbox.pagseguro.uol.com.br)
+Put your credentials of PagSeguro sandbox. This credentials you should get at [PagSeguro SandBox](https://sandbox.pagseguro.uol.com.br)
 ```js
 PAG_URL=https://ws.sandbox.pagseguro.uol.com.br
 PAG_EMAIL=
 PAG_TOKEN=
 ```
 
-**2 - URL to send return of PAGSEGURO notifications**
+**2 - URL to send return of PagSeguro notifications**
 
-Put here the URL that receives the return of all notifications sends by PAGSEGURO. They send all status change of signature through these notifications.
+Put here the URL that receives the return of all notifications sends by PagSeguro. They send all status change of signature through these notifications.
 
 **_PAGSEGURO send notification via POST method._
 ```js
