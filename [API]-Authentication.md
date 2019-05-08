@@ -1,10 +1,12 @@
 ### Authentication [/auth]  
+🇧🇷  
+`Autenticação`
 ```js
-URI: https://your-example.io/api/v1/auth
+URI: https://your-example.io/api/v1/auth [POST]
 ```
-### Get your access token [ POST ]
-
-> The access token is required for almost all requests in API.
+> The access token returned here is required for almost all requests in the API.  
+🇧🇷  
+`O token de acesso obtido aqui é obrigatório na maioria das requisições.`
 
 **REQUEST**    
 + HEADERS
